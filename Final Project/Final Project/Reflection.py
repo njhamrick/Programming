@@ -18,3 +18,8 @@
 # loops, conditional statements, and file handling. I used my previous assignments and course lecture materials for help with writing my programs 
 # and troubleshooting. This project helped strengthen my understanding of Python and demonstrated how programming can be used to create practical 
 # applications based on everyday activities and personal interests.
+
+
+# References:
+# Week 9 Lecture - File Handling
+# Week 9 Homework - File Handling
