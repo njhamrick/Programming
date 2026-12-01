@@ -107,3 +107,7 @@ while True:
         break
     else:
         print("Invalid choice. Please enter a number from 1-5.")
+
+
+# References:
+# Project 5, Program 1 - Everwynn Tower Enchantment Room Inventory Manager
